@@ -1,0 +1,334 @@
+"id","name","city","lat","lon"
+"201e9efc-4abe-457f-83f5-dd918eff512d","Batman","Batman",37.89971,41.14107
+"48664c85-bace-45f2-bb43-7da82213fd7d","Van","Van",38.5192,43.35986
+"4fab1c99-0bc7-46fb-9f9d-f03ebb52650d","Van - İpekyolu","Van",38.49064,43.40517
+"901c1e19-12e9-4f0e-a7cb-d099af4ff7b3","Şanlıurfa - Karaköprü","Şanlıurfa",37.2022,38.81172
+"fab9711d-de3e-4326-80ec-4e0d19af5bf3","Şanlıurfa - Eyyübiye","Şanlıurfa",37.11287,38.80927
+"23ac6ffc-1067-4c8e-ad2d-2ba5da78b876","Batman - 2","Batman",37.88911,41.10831
+"7e2c786d-3cdb-475a-bb48-caad2306a566","Diyarbakır - Üçkuyular","Diyarbakır",37.96457,40.14645
+"c7fe8c73-491d-4e7e-8d16-3632513295f3","Diyarbakır - Talaytepe","Diyarbakır",37.93509,40.13554
+"800c71ba-9668-4df7-9cd4-226cbdb7445b","Diyarbakır - Diclekent","Diyarbakır",37.94301,40.18485
+"0f3b9672-170d-4f33-9549-03f02e3e38f0","Diyarbakır - Bağlar","Diyarbakır",37.9199,40.16691
+"8560f8d1-c514-4a9c-a076-052a7079f680","Şırnak - Silopi","Şırnak",37.24834,42.46959
+"ca4b7a1e-520a-4795-9b2e-1f4df41d81d9","Bursa-Kestel (Hilal Parkı)","Bursa",40.19512,29.21859
+"879bbab7-c88a-4ed6-8f67-a772bafabdb5","Bursa-Gürsu","Bursa",40.20648,29.18747
+"c69adf3a-b2d1-4c6e-8ed1-c949b1251d7f","Niğde - Bor","Niğde",37.88724,34.55395
+"ed5b48d0-14c4-47a4-8ad1-b5db53ae72c9","Ankara - Sıhhıye","Ankara",39.92725,32.8594
+"629da8fe-f185-4682-a182-f1503c6d1043","Muğla - Yatağan","Muğla",37.34311,28.14719
+"12052834-4c46-4d1b-bc3b-531f6ad4404d","Afyon - Sandıklı","Afyonkarahisar",38.46048,30.26877
+"1b26a068-8741-4890-8362-de56754cda85","Karaman - Ermenek","Karaman",36.64054,32.88488
+"6d586cdf-89e3-4622-ba6c-643710d98676","Kayseri - Melikgazi","Kayseri",38.72291,35.51873
+"020ac440-2eaa-4bfc-81fe-aa4e5fd57c30","Kayseri - Talas","Kayseri",38.69894,35.55345
+"46d1740c-6c61-49b0-ac3a-39702a83bc33","Kayseri - Kocasinan","Kayseri",38.74463,35.48191
+"3cbb31e6-70e4-443b-951f-710d647ac912","Nevşehir - Avanos","Nevşehir",38.71615,34.84728
+"98a17be3-8c0f-419c-acc0-a31a77ed6859","Ankara - Ulus","Ankara",39.94007,32.84992
+"70eab846-760b-4ade-9c45-9f70626ed71b","Mersin - Tasucu","Mersin",36.30297,33.91819
+"78260ef6-a391-44c9-bf25-d1ad45a47135","Hatay - İskenderun Merkez","Hatay",36.57976,36.16682
+"69cf97d8-8d6b-4fe4-b2c8-db9f2984f8e3","Mersin - Akdeniz","Mersin",36.82854,34.64099
+"4a98c392-a772-4c64-9cca-9c859e24736a","Mersin - Toroslar","Mersin",36.82865,34.59911
+"b0d9c5fb-a44c-418e-bd05-b5640e83a3a5","Mersin - İstiklal Cad.","Mersin",36.79607,34.62369
+"5b6adad8-4f3e-4372-ba40-d8f34589dfb3","Mersin - Huzurkent","Mersin",36.87659,34.81422
+"65356773-a215-4e00-9dfb-b0de069fd0c8","Mersin - Tarsus","Mersin",36.91172,34.88758
+"a0798101-04dc-4964-8c00-487825b35fc1","Adana-Yakapınar","Adana",36.95784,35.60662
+"0ed2ff0e-9900-4e7b-ba64-c40e820104b2","Adana-Turhan Cemal Beriker Bulvarı ","Adana",36.99192,35.32605
+"d216d40e-e569-4397-9e82-3cd4bd881636","Konya - Sarayönü","Konya",38.49411,32.45754
+"248d338b-6f5b-4492-b805-e46fb2528e4d","Konya - Trafik","Konya",37.88831,32.49359
+"95f02c10-c8a5-411c-96f4-bdb2f5cd122a","Konya - Akşehir","Konya",38.35569,31.42026
+"41c45b89-cc96-4378-be68-0a3d113fa324","Antalya - Gazipaşa","Antalya",36.2811,32.28734
+"fff7e822-17ef-42a6-9095-46776435f324","Antalya - Muratpaşa","Antalya",36.89237,30.73343
+"ecd01521-0b0d-41ae-ba95-7cf761c80331","Antalya - Manavgat","Antalya",36.78975,31.45265
+"a28335de-f862-48fe-bae4-c653e26cc640","Antalya - Trafik","Antalya",36.88873,30.68358
+"36b6a6e2-056d-4671-ac00-a65804e5eb13","Antalya - Serik","Antalya",36.91817,31.09291
+"70ed2593-0349-447d-8379-66edcfebef39","Antalya - Alanya","Antalya",36.55504,31.98646
+"9b169e4c-7e01-4fc0-a29b-99a9a55ce0f2","Afyon - Merkez/Karayolları","Afyonkarahisar",38.74795,30.55361
+"f4ef2c5c-ed19-434d-bd94-37d338994c44","Antalya - Kumluca","Antalya",36.31771,30.27747
+"81ad3847-bdfd-4520-be48-4fde44a7e97d","Konya-Karatay (Sunaypark)","Konya",37.84449,32.51334
+"207c6f14-8243-4a49-b970-367cb0e93b96","Gaziantep - Beydilli","Gaziantep",37.04438,37.39556
+"9a381f61-657b-42ea-be87-ae7216ae953a","Adana - Çukurova","Adana",37.04002,35.26998
+"febe0f72-6dc2-43a0-87a8-f47771a7fcca","Manisa - Ulupark","Manisa",38.61402,27.42705
+"ac05345c-f37e-4ec2-922a-014fa073ac00","Manisa - Salihli","Manisa",38.48184,28.16013
+"0a52d5f6-eb80-42ea-99d0-7233f7773538","İzmir-Kemalpaşa","İzmir",38.43076,27.41269
+"2b79754a-c5fa-4f28-8d36-b1594372efdc","Adana-Seyhan","Adana",36.9719,35.31531
+"9755df5d-5c4a-47f0-b748-b600477564b4","Konya - Bosna","Konya",38.01204,32.52125
+"e75cdf48-82f9-4692-afe5-46ab3f7fbbe9","Gaziantep - Fevzi Çakmak","Gaziantep",37.07801,37.35457
+"69040255-723b-4eef-969a-7d1c95e81560","Gaziantep - Nizip","Gaziantep",37.00995,37.80398
+"ffd0ab04-19ab-4245-b5d4-9fc005f0a335","Gaziantep - Gaski D6","Gaziantep",37.04711,37.35913
+"1391e55f-9df5-429c-b2fb-ed4a8e44a73f","Uşak","Uşak",38.66395,29.40451
+"99cf689e-1e80-4b00-a641-b37eb694014a","Uşak-Trafik","Uşak",38.67318,29.40613
+"26b060a2-b5f4-4d13-92c8-d1fb239722b7","Konya - Laboratuvar","Konya",37.89953,32.44893
+"aa578dcd-5654-4282-af39-3765c54cf050","Konya-Ereğli","Konya",37.51218,34.04393
+"492a7d0d-84f0-4501-ae15-a7b466d3fca8","Eskişehir - Vişnepark","Eskişehir",39.76485,30.49728
+"4a62ebde-999c-4113-97f4-14ed0d2328a3","Denizli - Honaz","Denizli",37.75648,29.26476
+"56b75be4-b4cb-49d2-b126-4bb3974469c1","Gaziantep-Atapark ","Gaziantep",37.08866,37.42586
+"ec35e67b-2f49-4568-add1-d82425656a53","Ankara - Mamak","Ankara",39.91681,32.89397
+"eec16797-8c1b-400a-b54f-2ae953afc694","Ankara - Çankaya","Ankara",39.87106,32.8577
+"60d3d2c2-5f2c-4149-ad90-830b3dafaba2","Burdur - Bucak","Burdur",37.45284,30.56726
+"86ee28de-6616-4609-84dc-a0b6cad05060","Zonguldak - Çaycuma","Zonguldak",41.42137,32.08305
+"a24eb747-acf0-479b-8308-153f0692c6e1","Ankara - Etlik","Ankara",39.97386,32.82279
+"4ef4bba3-8aeb-47ff-92ec-abea041e6001","Ankara - Ostim","Ankara",39.98141,32.74405
+"7f426b4e-88e3-4132-b9b6-9bffb7721eb6","Kırıkkale - Bulvar Park","Kırıkkale",39.8445,33.4999
+"3250d2a7-df2b-40ac-9137-96b321454a20","Kastamonu - Azdavay","Kastamonu",41.68594,33.50451
+"29882680-c708-43f0-aaaa-0c15cb450fee","Bolu - Abant","Bolu",40.60358,31.25938
+"b6cee520-e791-43ad-8584-be4a6cdb89bc","Ankara - Etimesgut","Ankara",39.93982,32.64
+"fcdb32a0-2456-457f-b312-415956e8e1e6","Ankara - Batıkent","Ankara",39.95314,32.72698
+"00fea4a4-20f6-4a2d-9390-90a385f24907","Düzce - Valilik","Düzce",40.83906,31.15437
+"8edebd0f-64ed-4221-9430-79627451d882","Ankara - Törekent","Ankara",39.98375,32.57651
+"a87c1c3e-e5aa-4629-8081-96297e4f172e","Ankara - Polatlı","Ankara",39.57662,32.12944
+"be837236-0704-447c-8a43-ccce0f3ded55","Zonguldak - Kozlu","Zonguldak",41.43505,31.74586
+"075baaeb-f534-4550-bf35-54e75c2a1d40","Eskişehir - Cumhuriyet Bulvarı","Eskişehir",39.76635,30.52987
+"e7dc40a8-a1b2-44de-99bc-33770261e101","Ankara Yaşamkent","Ankara",39.86171,32.63967
+"0e65b889-6465-48f5-8108-247950f1d17f","Eskişehir - Odunpazarı","Eskişehir",39.75803,30.56384
+"6c495e9e-06cd-4d20-b6b5-5aba277db99b","Eskişehir - Metin Sonmez","Eskişehir",39.71476,30.61754
+"c3fe5e8e-579d-448b-8137-e7cd7e447ab1","Zonguldak - Kilimli","Zonguldak",41.48561,31.83781
+"527475d6-66f5-4023-8b97-f60ff4557121","Konya-Erenköy-Belediye","Konya",37.9068,32.46001
+"813e866c-ff90-4cd7-bfb7-36ff67b13902","Yozgat - Sorgun","Yozgat",39.80693,35.18149
+"3de006fe-6252-4f09-8a08-4539ed5cb43c","İstanbul - Tuzla","İstanbul",40.84312,29.30262
+"7ba8a159-e8bc-4225-b5e4-ccf8bde97aa5","İstanbul - Arnavutköy","İstanbul",41.22092,28.70756
+"8e79f4d4-95e2-43db-ab78-59921013af3d","İstanbul - Sancaktepe","İstanbul",41.00322,29.22594
+"573c0ee4-9a0e-4ad9-aa2f-860870932189","İstanbul - Bağcılar","İstanbul",41.03275,28.84295
+"1e84823d-9992-40ed-9257-be447dd8c2a3","Tekirdağ - Çorlu - MTHM","Tekirdağ",41.15621,27.81772
+"6f219e78-f84e-415f-95bf-f975ca45fc84","Denizli - Çivril","Denizli",38.30092,29.73728
+"d07cf4db-1548-4a41-b1f4-f267ca47df62","Kütahya - Atatürk Bulvarı","Kütahya",39.42359,29.98878
+"65368962-c50c-4d4c-b0f6-90a8b7b22b66","Karabük - Tören Alanı","Karabük",41.19722,32.62349
+"11b764c9-a731-4cab-a40b-4d25c1a92593","Balıkesir - Merkez - MTHM","Balıkesir",39.64867,27.89047
+"bc9c0cbe-eb38-46bd-a1da-535ba40d728b","İzmir - Aliağa - Bozköy","İzmir",38.72443,26.95909
+"1f4e258c-2212-46b0-a3db-f97182b57737","İzmir - Karabağlar","İzmir",38.38406,27.10663
+"f85eedd5-224b-45e9-88fd-757fe4c0a72e","İzmir - Karaburun","İzmir",38.58492,26.56373
+"df9142f3-3b6c-46d6-8738-1316a6ef64dc","Zonguldak - Çatalağzı Cumayanı","Zonguldak",41.49646,31.88019
+"6dbac7ff-1177-4de5-8684-a1590a696ba2","İzmir - Aliağa","İzmir",38.79504,26.96353
+"d3359315-e62c-4d26-aecf-ed5d7e352e33","Tekirdağ - Çorlu OSB - MTHM","Tekirdağ",41.18073,27.81543
+"376cfe9f-0a11-4483-8f49-c8f444bee984","İzmir - Eğitim İstasyonu","İzmir",38.42217,27.19976
+"f561c8db-71ee-42f7-be51-7c2dbbb7afad","Muğla - Milas","Muğla",37.31131,27.78295
+"2d646ef9-dc60-459a-938e-62f1a68de597","Çanakkale - Biga - MTHM","Çanakkale",40.21491,27.24263
+"59f64c81-69da-4750-83b4-cdd5a89fabda","Kocaeli - Gebze OSB - MTHM","Kocaeli",40.84578,29.42518
+"30501c78-3f09-4c38-beae-c8a8d1c1edc4","Aydın - Germencik","Aydın",37.86314,27.6647
+"bb04d2d0-aec5-49c4-b917-c2820bcfc8f8","Balıkesir - Edremit - MTHM","Balıkesir",39.59967,27.00401
+"8965f58c-d864-4e78-9fa4-167a2db6d4c1","Manisa - Kırkağaç","Manisa",39.08408,27.79424
+"8ed105e7-26b3-401e-b1a9-14a2cbf15f3a","Muğla - Trafik","Muğla",37.21175,28.36655
+"2b6f165b-dbef-4d0a-a938-c262012a4df3","Kocaeli - Gebze - MTHM","Kocaeli",40.81043,29.43618
+"3a6911b6-b0f2-4262-85ae-dcadd33c3d92","Karabük - Safranbolu","Karabük",41.25316,32.67337
+"c199d715-4d05-497e-be36-035503b29407","Sakarya - Hendek OSB - MTHM","Sakarya",40.76313,30.64859
+"168b8c5b-f0a5-4a89-a3fc-303799bf23de","Bolu - Kızılay Parkı","Bolu",40.73241,31.59944
+"00b1dcdb-702d-459b-8399-30548d8164ec","İzmir - Bornova","İzmir",38.45462,27.23111
+"7fb1186a-c269-4b5a-898f-8215d6903920","İzmir - Torbalı","İzmir",38.14546,27.36275
+"575c379c-3b84-43bf-b5b8-8d9aa833488c","Düzce - Bahçeşehir","Düzce",40.86068,31.22882
+"1599cdaf-31de-4518-9c2b-a7c101097850","Denizli - Sümer","Denizli",37.78882,29.09378
+"53ff88ea-ffbc-47d0-a4b8-b851863517eb","Muğla - Fethiye","Muğla",36.62637,29.12915
+"b4baec8c-c7c7-45f4-ae31-f2849545ee13","Aydın - Söke","Aydın",37.75265,27.41138
+"785688ab-6414-43cd-9b25-1491e0c49ec7","İzmir - Menemen","İzmir",38.61024,27.07762
+"1fecf6fd-e459-4712-86d2-121852ddc8ad","Trabzon - Uzungöl","Trabzon",40.61791,40.29936
+"e6c6c6b4-0ac5-45e8-9186-df25cb79488e","Zonguldak - Çatalağzı Kuzyaka","Zonguldak",41.5106,31.89651
+"41f90c1f-570d-46cd-9beb-493d9162639a","İstanbul - Beylikdüzü","İstanbul",40.97165,28.61278
+"3cb2525d-15e6-48b7-84d2-df139b14e991","İstanbul - Sultangazi 2","İstanbul",41.10773,28.87438
+"aa68d3ab-2188-4821-869d-a528b61a05c6","İstanbul - Sultangazi 3","İstanbul",41.11442,28.85193
+"593780cc-69d7-417c-8089-8672c509bc0b","İstanbul - Sultangazi 1","İstanbul",41.10914,28.89435
+"e19afdb5-37a4-48d6-b13b-a04793312030","İzmir - Gaziemir","İzmir",38.31689,27.13624
+"90760447-592c-4d0a-90f0-59357f9655df","Kırklareli - Lüleburgaz-MTHM","Kırklareli",41.39802,27.34823
+"251a7ea1-e3ff-4b2f-a4d2-1231118f83fa","Ankara - Bahçelievler","Ankara",39.91836,32.82292
+"c960495f-431d-43ef-a4a2-dc663214b73a","Ankara - Keçiören Sanatoryum","Ankara",39.99904,32.85606
+"0ef764db-fca4-437f-8db5-3ffba88a6073","Ankara - Demetevler","Ankara",39.96775,32.79566
+"291d6758-cd2d-4bd3-bcb5-1280baf23a40","Adıyaman","Adıyaman",37.75511,38.27741
+"a426a9f3-00db-4e08-97ac-fb4b3884ea6c","Çorum","Çorum",40.55415,34.96307
+"30fa1781-ca99-4e08-8b7a-5d47727acfa5","Kocaeli - Alikahya-MTHM","Kocaeli",40.77097,30.00771
+"281afc9d-f012-429c-9cdc-de24e9e817e8","Şırnak","Şırnak",37.52278,42.45516
+"15658d72-2e89-442c-b167-9d742a8f6348","Kocaeli","Kocaeli",40.76452,29.94931
+"0cb00e22-7298-4a0e-8227-5b87329d592a","Sivas - Meteoroloji","Sivas",39.74375,37.00173
+"eb3da119-cc11-4327-a973-54a6cc9cb7db","Denizli - Trafik","Denizli",37.76736,29.09589
+"062c071b-d2cf-4315-a6bc-e7a81b99b9a2","İzmir - Karşıyaka","İzmir",38.46075,27.11456
+"e3619d68-f50f-4657-a9de-1b387156ac88","Ürgüp Mustafa Paşa Belediyesi ","Nevşehir",38.58438,34.896
+"85142ffb-5e36-4ac9-a023-59e20533546a","İzmir - Ödemiş","İzmir",38.22594,27.97085
+"d5d4c5ff-12d5-4fbe-9199-88ab410020f4","Manisa","Manisa",38.61537,27.40493
+"bdc1f3d0-0048-4603-80bb-af46609a6900","Adana - Doğankent","Adana",36.85414,35.34655
+"bc2deba2-f0b0-4faf-a06f-8a342e0a6b2b","Manisa - Alaşehir","Manisa",38.41736,28.50702
+"790c34fc-7b13-4a05-932f-e8094051b227","Erzurum - Aziziye","Erzurum",39.91776,41.26969
+"9a9414d8-4ab6-4d77-9643-7695c9ef8231","Erzurum - Palandöken","Erzurum",39.86913,41.27503
+"540c64a9-8411-4504-8982-9fc23ac2679e","İstanbul - Mecidiyeköy-MTHM","İstanbul",41.06599,28.99434
+"adca6b11-c1f3-4a09-8f81-36d127177c07","Çankırı","Çankırı",40.59591,33.62433
+"8202bca5-c2cd-4291-a90c-c547d2f60b95","İstanbul - Fikirtepe -MTHM","İstanbul",40.99337,29.06588
+"53569697-8adc-408b-a406-eaaca110b00d","Amasya","Amasya",40.66648,35.83552
+"69b665c8-f69d-4e26-8f01-2e01ba357634","Bursa - Beyazıt Cad.-MTHM","Bursa",40.18571,29.08047
+"05fc36cb-0383-4df4-8a30-08d0a9612e41","İstanbul - Şile-MTHM","İstanbul",41.17037,29.56304
+"12b80551-fa3c-42da-8372-2d12c83689f1","Ordu - Ünye","Ordu",41.12086,37.27997
+"b94d1cf3-140c-496e-9ad1-44e036a33931","Yozgat","Yozgat",39.81886,34.80692
+"514cea10-d14d-4ec9-a035-1a99623ee81a","Balıkesir - Erdek-MTHM","Balıkesir",40.48974,27.97893
+"c3892899-860e-4f2a-ac46-308590fd3d8b","Kayseri - OSB","Kayseri",38.74046,35.3754
+"08157243-d18c-41f5-a3fe-3038c6d1da2b","Sinop - Erfelek","Sinop",41.94572,34.99287
+"3b1e9930-2774-4b2b-977a-44bbc915df64","Amasya - Şehzade","Amasya",40.65721,35.83836
+"56662403-7c58-42f8-929e-911cca9e99fe","Konya-Karatay-Belediye","Konya",37.86819,32.51631
+"e21efb2b-6f82-4f00-8d1e-ea94cacdcfff","Erzincan","Erzincan",39.74332,39.49533
+"460a3f3c-0395-4372-8a58-c84837ab144d","Artvin - Hopa","Artvin",41.46797,41.49132
+"7a8fdd1a-2aae-4128-a1b6-1064d760d108","İstanbul - Silivri-MTHM","İstanbul",41.08926,28.25552
+"8bc851d6-0d81-420f-b0fd-244f2abc1433","Aydın - Trafik","Aydın",37.83942,27.84545
+"4f00873d-af5c-49bf-97ea-b495a29e4271","İzmir - Şirinyer İBB","İzmir",38.3825,27.14833
+"468cc0a0-b049-4da4-ba17-e392ef06eca7","Bitlis","Bitlis",38.4093,42.11125
+"9eddd8f1-cf1b-4284-aa41-a9b32d87c702","Balıkesir","Balıkesir",39.63919,27.89325
+"529250fd-20b0-465c-b048-ad867d06a5e5","Aydın","Aydın",37.8544,27.81771
+"f749f9d3-6815-4b0f-89f7-763b836131f9","Kütahya - Heymeana Cad.","Kütahya",39.41188,30.00862
+"15cf6271-60b4-4dae-9d7f-022460816e3b","Amasya - Suluova","Amasya",40.82306,35.64799
+"cae3b64c-17b2-4a84-a18e-8a837058cb2e","Mersin - Yenişehir","Mersin",36.77372,34.558
+"24886a30-ad4d-4018-8ede-a72b056d321e","Nevşehir","Nevşehir",38.62326,34.70139
+"29125b03-49f3-46eb-bf3a-35a6fa844d6f","Tokat - Meydan","Tokat",40.31833,36.55194
+"94b5c684-1c23-4da9-a193-8c1a21e3b3a5","Kocaeli - Yeniköy-MTHM","Kocaeli",40.7042,29.8845
+"a7bad77d-1c2f-4de7-9208-70631bddaa25","Trabzon - Fatih","Trabzon",40.99871,39.69256
+"e3852967-13f5-4657-a25e-2004a9a9ee97","Aydın - Efeler","Aydın",37.83395,27.84088
+"5338b0b0-796c-4105-a3b5-5101e5661a40","Samsun - İlkadım Hastane","Samsun",41.27792,36.33809
+"2af14e3a-831c-4476-a623-526ab1e92e39","Karaman","Karaman",37.17097,33.22712
+"332d897b-81d5-427c-a278-6b9b841da3d5","İzmir - Güzelyalı İBB","İzmir",38.39583,27.08278
+"693a75eb-ed69-48e7-a860-fad8bb1be336","Osmaniye","Osmaniye",37.08572,36.25436
+"2fa5ef85-c842-49e0-9581-39f6dc0a6fa4","İstanbul - Sultanbeyli-MTHM","İstanbul",40.98449,29.26883
+"73ab878a-0bd0-4104-b7d7-63a4acb2678a","Bilecik - Bozüyük-MTHM","Bilecik",39.90406,30.05312
+"73dc8b4a-51d0-4055-992d-48d934df56d3","Ağrı","Ağrı",39.71953,43.03867
+"b358570b-ad24-4750-b667-e8c26f115a21","Hakkari","Hakkari",37.57435,43.73882
+"1bd35510-426a-4934-9c0f-e9fe22750ee8","Kocaeli - Dilovası-İMES OSB 1-MTHM","Kocaeli",40.81146,29.58331
+"1b346806-f22c-4347-99e9-2479ac16ac2b","Kırklareli - Limanköy-MTHM","Kırklareli",41.88529,28.05603
+"c75060c5-d28b-4071-899e-b7fd29eba457","Adana - Valilik","Adana",36.99934,35.31272
+"dfabaef6-2ef2-43cf-b12f-92ab0a6c3ec3","Niğde","Niğde",37.96839,34.68558
+"9ae9635a-b122-4626-8a51-46a71ffbcb96","Afyon-Selçuk Cami","Afyonkarahisar",38.77342,30.52796
+"ed9a6e1d-1058-4b33-81bb-b5feb917e52e","Edirne","Edirne",41.6579,26.58478
+"9c73dd7a-36e7-4d55-a5db-ec1d218641f7","Ordu - Altınordu","Ordu",40.98364,37.87827
+"71c5c671-f4a0-4cb6-8986-941945e73ba6","Sakarya","Sakarya",40.76699,30.39386
+"7058210e-a4b5-4b90-9e46-ec674d6e52cd","Zonguldak - Trafik","Zonguldak",41.45229,31.78719
+"6645d178-7d3c-4aa7-a2e7-7e2008852821","EMEP - İzmir Seferihisar","İzmir",38.23042,26.83409
+"c2cf2cc5-04df-47ed-9686-b658221526f2","Elazığ","Elazığ",38.67403,39.20852
+"10fec461-d26a-485c-8649-2339a4c2559c","Ordu - Fatsa","Ordu",41.02719,37.50005
+"452a017b-77b6-4e51-9589-eb0416ab2c9a","Siirt","Siirt",37.93197,41.9351
+"954b562e-1c2e-49ae-804f-b284a56e5d52","Bolu - Karaçayır Parkı","Bolu",40.72639,31.60503
+"3793c2a7-f347-4f36-a756-237aca1d5d12","Çorum - Bahabey","Çorum",40.54638,34.96757
+"94d6bbd2-4811-42e5-a5a0-060f51cc852d","Yalova - Armutlu-MTHM","Yalova",40.52922,28.78448
+"c5af5da0-cec1-4782-ac0a-7d7a85b5f0f1","Çanakkale","Çanakkale",40.14157,26.39936
+"7b20ced2-0018-4869-8b12-7dadc27889a9","Erzurum - Pasinler","Erzurum",40.03356,41.57221
+"9c126c73-f8bd-4dd5-9a92-2399041bef4a","Kocaeli - Dilovası-İMES OSB 2-MTHM","Kocaeli",40.83835,29.58035
+"9d4d9186-79b9-4667-b34c-c228561dab43","Şanlıurfa","Şanlıurfa",37.16039,38.78687
+"2251836e-afa4-40d6-9135-04551e7ce431","Bayburt","Bayburt",40.25469,40.2205
+"5137df3f-320b-4d01-99ee-7db07c278e8f","Zonguldak - Karadeniz Ereğli","Zonguldak",41.25109,31.43087
+"c83902d3-a077-48aa-83b5-046ce9d13027","İstanbul - Ümraniye-MTHM","İstanbul",41.02444,29.09975
+"38c9f703-bdbb-43bf-ae0e-e51384bbd31e","Samsun - Yüzüncüyıl","Samsun",41.29091,36.32834
+"06be4d8d-ae1b-4d7e-b67a-c034abdc3992","Kayseri - Hürriyet","Kayseri",38.71525,35.47019
+"410336ce-0c4f-45ba-9c2a-e5470b41551e","Kayseri - Trafik","Kayseri",38.71731,35.48689
+"073ba16f-a576-45ee-b0cf-e56aa70f2253","Ankara - Kayaş","Ankara",39.9254,32.92675
+"488a7170-05ff-4366-ba4b-a86d27d262e3","İzmir - Yenifoça","İzmir",38.74473,26.83169
+"416f2d64-7c04-4b18-af2f-cb2d42a75d0f","Tekirdağ - Çerkezköy - MTHM","Tekirdağ",41.31835,27.98015
+"8c4e2bce-79a1-4970-beda-e5cae28bd790","Düzce","Düzce",40.84145,31.13875
+"55268802-e8d7-4665-b063-05502db18cc3","Malatya","Malatya",38.34975,38.34108
+"a2d5fdcc-024d-494b-be97-cc14b0436245","Sinop - Boyabat","Sinop",41.46123,34.77699
+"1e811293-62fd-472b-a3e6-a883575444e8","Erzurum - Taşhan","Erzurum",39.90781,41.27307
+"0dfb1fb4-230e-417d-92cb-e354d8495ef9","Giresun - Gemilercekeği","Giresun",40.9145,38.39873
+"b046ee76-3503-4751-8d22-0746a7e554c7","Kocaeli - Körfez-MTHM","Kocaeli",40.7461,29.78891
+"2af876e1-cf2d-4cf2-bc06-a8863c66710a","Bartın","Bartın",41.63222,32.33651
+"440cbe5b-2167-42df-88fb-82395aaad2d5","Giresun","Giresun",40.91307,38.34029
+"094547d5-bf2b-44bf-8016-0750ad767211","Kırıkkale","Kırıkkale",39.84318,33.51821
+"e4add9c8-61de-4aa3-b781-aa130e7d4c1f","EMEP - Ankara Çubuk","Ankara",40.28978,33.01293
+"5a23cf12-2acd-4813-b3c3-a98edc41d3f2","Yalova","Yalova",40.6534,29.26161
+"2a865979-15b8-48d4-9f37-0751302aa854","Iğdır - Aralık","Iğdır",39.78629,44.62012
+"f876d75d-2deb-45d0-aea8-81527f471dcc","Rize - Ardeşen","Rize",41.12743,41.04724
+"ef5c7f43-a7ff-46a0-8e48-293a6b9f5a88","Muş","Muş",38.74172,41.50577
+"405d6bab-7d31-4056-b914-015b8e7306b5","Kocaeli - Dilovası","Kocaeli",40.78873,29.5372
+"724cc12d-9c44-4fed-b72d-29587bb581fd","Aydın - Nazilli","Aydın",37.90791,28.32202
+"468478b7-ace5-4bd3-b89a-a9c1c2e53080","Adana - Çatalan","Adana",37.18635,35.26203
+"37ece370-b131-43d6-b6f0-aa080d8a1b2f","Bingöl","Bingöl",38.88632,40.50601
+"3f21f025-610c-4471-8fec-0001718dd05e","Muğla - Musluhittin","Muğla",37.21701,28.35349
+"bd874dd5-a88f-4659-a966-c9dbc643bf93","Diyarbakır","Diyarbakır",37.91537,40.22492
+"abc52c1b-0dfa-46ab-b4eb-028a30f35ed6","Çanakkale - Çan-MTHM","Çanakkale",40.02859,27.04561
+"1d21b76f-babc-4909-b6c6-ae581a724ba2","Çanakkale - Lapseki-MTHM","Çanakkale",40.403,26.77067
+"6d7379b2-a240-4670-ab65-b04671c43373","Bursa - Kültür Park-MTHM","Bursa",40.19574,29.04615
+"e3cf98ea-d56d-4703-9dc2-b102c2a8b199","İstanbul - Kandilli-MTHM","İstanbul",41.07464,29.05901
+"a02766c5-1afe-40b5-b323-55f86d79e89a","Sivas - Başöğretmen","Sivas",39.74865,37.0258
+"2cdec331-2c7c-4c98-b7a1-ccae22b5b8e3","Ordu - Karşıyaka","Ordu",40.97377,37.90764
+"b929aa36-b6f2-441e-b0e7-1dd8d3dad243","Artvin","Artvin",41.17534,41.81853
+"ec772d9f-3404-476c-8516-1e6fa570d7c5","Iğdır","Iğdır",39.92642,44.0538
+"d80457d6-c4ac-4f6a-ad97-5555b2ddb67f","Tekirdağ","Tekirdağ",40.97093,27.49954
+"58dff545-6a85-45a7-a045-547c9ea17711","Ardahan","Ardahan",41.10637,42.70521
+"b3b86485-67c0-4bf1-8226-1b4d29a9dfe2","Manisa - Soma","Manisa",39.18228,27.61273
+"862bd2b3-3434-4a69-8b7a-1b9dccdec63c","İzmir - Konak","İzmir",38.42389,27.14073
+"4b418e5d-ca52-4710-b6b7-ce89ee1b3609","Karabük - Kardemir 1","Karabük",41.1921,32.62723
+"221cc41a-5d98-47eb-99f8-6f2d52948463","Konya - Meram","Konya",37.8601,32.47532
+"c6364fd7-0dc9-41b2-a465-8e41dc2578c9","Samsun - Atakum","Samsun",41.32548,36.29664
+"5d39b9c7-b0db-49dc-b24b-1d4406819483","Ağrı - Doğubeyazıt","Ağrı",39.54897,44.07825
+"4e954b63-7d7a-4d45-8662-fddeb9c4ace5","Ağrı - Patnos","Ağrı",39.23659,42.85292
+"581f18fd-cabd-42eb-9f87-fcfb94a0534e","Tunceli","Tunceli",39.10953,39.54447
+"fcb6d9b7-11f6-428d-b251-35fc5d89195f","İzmir - Alsancak İBB","İzmir",38.43222,27.14444
+"9e1061e0-3ba0-4803-8883-a25a3a5ec0f5","Aydın - Didim","Aydın",37.35851,27.20783
+"a6756a86-6814-43e1-a500-1baef35b11cf","Denizli - Merkezefendi","Denizli",37.77619,29.03209
+"d8cd7cce-02b0-42cc-be36-376f85e1bd79","İstanbul - Üsküdar-MTHM","İstanbul",41.02706,29.02491
+"b0951268-0548-4f75-8740-e028e5775d20","Balıkesir - Bandırma-MTHM","Balıkesir",40.34796,27.97492
+"d93f8472-8b36-4854-ac7e-ffdd42f4a254","Mardin","Mardin",37.31641,40.72707
+"1462f679-70f0-4de4-a925-e0a5c1b86221","Bursa - İnegöl-MTHM","Bursa",40.0776,29.49226
+"7457faa5-ccef-4f05-857a-57f809ae8c01","Edirne - Keşan-MTHM","Edirne",40.8492,26.63712
+"1471766a-b827-44de-be15-a0e452e12874","Kütahya - Tavşanlı","Kütahya",39.5421,29.49229
+"6d169752-eabc-4f7e-87ea-6cf10b452486","İstanbul - Başakşehir-MTHM","İstanbul",41.09553,28.78987
+"7ceba13a-7281-4420-a941-6e53fc276c45","İstanbul - Şirinevler-MTHM","İstanbul",41.00244,28.83867
+"c0eb93c9-d231-438b-a2b6-9fb9bf37247d","Kırklareli","Kırklareli",41.72443,27.21483
+"b7a0d184-331c-4ab0-b2c3-d80bac39db0f","Kocaeli - Kandıra-MTHM","Kocaeli",41.13102,30.00665
+"b368e8c5-7b63-4494-835c-4c7b7daad1cf","Gümüşhane","Gümüşhane",40.45996,39.48059
+"56efb065-267d-4b21-91c9-2f9d880cd213","Trabzon - Meydan","Trabzon",41.00243,39.73121
+"ca22007c-ffb4-40a3-adf4-2fb3ae5bf716","İzmir - Bayraklı İBB","İzmir",38.46222,27.16667
+"575665d7-e92d-4a1c-bc0d-ea9d5dcc5ed9","İstanbul - Sultangazi-MTHM","İstanbul",41.10771,28.87432
+"90e8d8b6-794c-4ce3-b432-60d2e1e2446d","Gürsu/Bursa (Seyyar-06DV9980)","Bursa",40.21807,29.19297
+"918ea8ac-f47d-465d-b82e-9489844514c2","Kırşehir","Kırşehir",39.13812,34.16824
+"76bc83d7-8391-4fd5-8587-0afecb8aef16","Bursa - Kestel-MTHM","Bursa",40.19548,29.20552
+"2781f406-d7ec-494a-8fc2-94898a18016a","Kilis","Kilis",36.71543,37.12713
+"ade43981-6a03-4b4e-9137-c5867d5481f0","Trabzon - Akçaabat","Trabzon",41.01413,39.59181
+"733f07df-4743-4510-92b9-c5a6602a7f00","Ankara - Sincan","Ankara",39.95306,32.58173
+"9e764d35-42c5-440a-9c3b-2ee939ae328e","Sinop","Sinop",42.02957,35.15495
+"bda017af-be25-4c5a-8621-4215f24534de","Kars - İstasyon Mah.","Kars",40.60516,43.10473
+"8a828c41-b151-4ee5-885c-0aac992deb5a","Samsun - Bafra","Samsun",41.56204,35.9082
+"8c0447cf-a815-4811-868c-2ae7051f8d2f","Bursa","Bursa",40.21646,29.03531
+"220efbcd-5c23-411d-8a76-439c448c51c9","Burdur","Burdur",37.7221,30.29385
+"dee414ee-760e-4c9f-8958-5f070e2ba25c","Yalova - Altınova-MTHM","Yalova",40.70055,29.5078
+"bfe1d1e3-31f6-40ed-81bc-45513c3807c4","Trabzon - Valilik","Trabzon",41.00584,39.71255
+"f945ce0f-7d60-4e10-a36f-5f4322cc134b","Rize","Rize",41.02158,40.53093
+"e710800e-41de-4c3d-ada8-6931b23d94da","Antalya - Kepez","Antalya",36.91489,30.70047
+"19ecf277-cd82-4391-ba82-be0f522c1c12","Isparta","Isparta",37.76025,30.57941
+"0dcb32e7-85c1-4c66-adba-fbe4771f9994","Kocaeli - İzmit-MTHM","Kocaeli",40.76818,29.9384
+"410c264c-4374-44e0-8290-12df7068725c","Çorum - Mimar Sinan","Çorum",40.5314,34.9443
+"0e7f071a-744a-46e1-ba0c-fc85cd589f58","Kocaeli - Gölcük-MTHM","Kocaeli",40.72636,29.79529
+"32ce0783-a15e-4344-9b14-63537f4f0ce5","Samsun - Tekkeköy","Samsun",41.22279,36.45839
+"d427e84e-2ec4-49a7-818a-135e002731a3","Amasya - Merzifon","Amasya",40.87431,35.45742
+"1eb466d5-8d74-495e-8b22-637febcdc5c2","İzmir - Karşıyaka İBB","İzmir",38.45417,27.10972
+"9902ebf4-b13b-4123-b856-d0df9ec8a228","Karabük - 75. Yıl ","Karabük",41.22981,32.66209
+"ae454df6-b450-44e5-aa51-d0e0f4481edf","Hatay - İskenderun","Hatay",36.71397,36.22385
+"db3099d9-3b4b-492c-929d-3971fa0ccd42","Konya - Karkent","Konya",37.89985,32.52888
+"e3d45e29-8ff9-483c-8799-9829ff8db98c","Tokat - Turhal","Tokat",40.38563,36.08287
+"6afef1b1-1b48-4545-9d53-d0e1461de1e5","Karabük - Kardemir 2","Karabük",41.17974,32.63098
+"4a5df435-f064-4031-b824-61c84f4aa309","Erzincan - Trafik","Erzincan",39.74645,39.49704
+"3c562951-0291-4be9-8405-f0424355353b","Denizli - Bayramyeri","Denizli",37.78016,29.08023
+"8195e14b-e889-4130-ade3-4b76e6f9f14c","Muğla - Milas Ören","Muğla",37.03098,27.97167
+"d5182d9a-a966-4c8e-a3d7-380c7cc7878f","Samsun - Canik","Samsun",41.26278,36.3531
+"7522614a-37ec-400d-a01a-13bfc58b2688","Bursa - Uludağ Üniv.-MTHM","Bursa",40.22204,28.87621
+"6b07d8e7-0de7-47ed-a215-f1547dfb1151","Kars - Trafik","Kars",40.60095,43.09684
+"6edbea5e-e575-4f89-9d7b-621c2e0c6c44","Ankara - Siteler","Ankara",39.96536,32.90723
+"d9f15eae-128a-4a71-ad30-141b4728a520","İstanbul - Kağıthane-MTHM","İstanbul",41.09235,28.97482
+"c31a108f-90bc-4426-b6bf-4a70239ab1b3","Adana - Meteoroloji","Adana",37.00418,35.34402
+"b7121624-b3a3-41af-8485-49bc60fe13bc","Kütahya - Kentpark","Kütahya",39.42818,29.96981
+"345297d6-3f00-477c-94f8-d4cc7a4a7cc3","Tokat","Tokat",40.3264,36.5551
+"c2c404d6-4e2e-43f3-94d7-9a6813432426","Sivas - İstasyonkavşağı","Sivas",39.7473,37.01333
+"ee13196f-69cc-4a64-91af-16c31cf3fc00","İstanbul - Esenyurt-MTHM","İstanbul",41.01934,28.66885
+"ae8b4d53-7a34-4f5b-a9c1-f3c0d35a9e0f","Tokat - Erbaa","Tokat",40.67029,36.56151
+"5095a053-4859-498f-88e9-bae31c596f7f","İzmir - Bornova İBB","İzmir",38.46917,27.22139
+"c8787cc3-6a70-48d9-aca4-3bdcda8ea3bb","Aksaray","Aksaray",38.36447,34.02851
+"55adcc75-632c-4fcf-9310-96f727af7020","Bilecik","Bilecik",40.14143,29.97781
+"bbb2e9fa-25d8-49c5-991c-9aac7bef5c54","Sakarya - Merkez - MTHM","Sakarya",40.76916,30.41017
+"56d322ed-3bea-466c-a701-16eca2124ef2","Trabzon - Beşirli","Trabzon",40.9944,39.66786
+"31898e1e-8605-4529-a7ca-97fd52f989b3","Sakarya - Ozanlar - MTHM","Sakarya",40.79076,30.39712
+"74c2cfa0-2131-4c24-88a8-d8f3732bab19","Edirne - Karaağaç-MTHM","Edirne",41.65914,26.53733
+"cd53ad65-780d-4f88-9493-f6f0cadfc41e","Erzurum","Erzurum",39.89814,41.27256
+"6158df4b-50eb-4461-a619-97bf9717780d","Tekirdağ - Merkez - MTHM","Tekirdağ",40.97721,27.50298
+"cb4cd1c2-b55b-484f-ac7a-505369405d00","İstanbul - Aksaray","İstanbul",41.01441,28.95395
+"377e1216-bcc7-42c0-aad8-4d5b3d602b78","İstanbul - Ümraniye","İstanbul",41.01269,29.16181
+"d6838e88-162e-4394-bd3c-efb9de513ac6","İstanbul - Büyükada","İstanbul",40.85215,29.11804
+"9e389c7a-45bd-440a-ba2f-db9c60c65a82","İstanbul - Kartal","İstanbul",40.91104,29.18305
+"61c3752d-2ff9-4d46-bc84-d7f303fa92e0","İstanbul - Kandilli","İstanbul",41.06248,29.05825
+"2f8ab9f0-eb04-4d62-bf67-d165cb015035","İstanbul - Kağıthane","İstanbul",41.0785,28.97079
+"b9709aaf-454d-4e41-af8c-ddc4302b1014","İstanbul - Çatladıkapı","İstanbul",41.00233,28.97512
+"a30101a6-349c-4f0d-b965-a68f2c6781e9","İstanbul - Üsküdar","İstanbul",41.01426,29.02469
+"179cd958-11aa-4e7a-8fa4-6eb2c852c2f6","İstanbul - Beşiktaş","İstanbul",41.05201,29.0094
+"ecafeb15-905e-4257-a25a-72accf287e2a","İstanbul - Kadıköy","İstanbul",40.99081,29.03337
+"6b7a9840-1e13-4045-a79d-0f881c4852ad","İstanbul - Maslak","İstanbul",41.10007,29.0245
+"08fa75a5-277b-4562-bf51-be549c9a25a2","İstanbul - Göztepe D 100","İstanbul",40.99336,29.07021
+"914b525e-f275-41e1-b45b-118ada8f08c3","İstanbul - Esenler","İstanbul",41.03687,28.88807
+"06cf354f-c56f-4375-a6c5-bb3d5e7d649e","İstanbul - Alibeyköy","İstanbul",41.05738,28.94612
+"6929a9ca-977d-4cb3-b1b5-26b95f4d4515","İstanbul - Yenibosna","İstanbul",40.99738,28.82704
+"ed81dc69-345a-479d-8b9b-e82db11b276e","İstanbul - Sarıyer","İstanbul",41.12792,29.0485
+"4c41948b-232e-472c-ada9-8f4d575c56ac","İstanbul - Avcılar","İstanbul",40.98727,28.73043
+"8cff7d4d-a5be-4e74-93ff-e75437639604","İstanbul - Kumköy","İstanbul",41.25044,29.03829
+"2054f684-6a42-438f-ae03-bb90445e71e6","İstanbul - Selimiye","İstanbul",41.00376,29.027
